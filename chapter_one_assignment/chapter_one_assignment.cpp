@@ -13,7 +13,7 @@ Problem No.: 26
 #include <iostream>
 // not using the std namespace in order to keep the global namespace clear.
 
-int main()
+int main() 
 {
     // declare variables
     double sale_amount, tax_rate; // Input values retrieved by the user.
